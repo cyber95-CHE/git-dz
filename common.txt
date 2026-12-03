@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "line from A" 
+=======
+"line from B" 
+>>>>>>> branch-b
